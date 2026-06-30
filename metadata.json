@@ -1,0 +1,6 @@
+{
+  "name": "Humanitarian Aid Response Tool (HART)",
+  "description": "An integrated platform to generate, manage, and publish Situation Reports (SitReps), Factsheets, and Monthly Humanitarian Updates across global humanitarian responses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
